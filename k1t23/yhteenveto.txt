@@ -1,0 +1,1 @@
+Claude toimi huomattavasti sulavammin kuin GPT ja teki vähemmän virheitä. GPT tosin toipui hyvin tekemistään virheistä eikä jäänyt kiertämään niiden kanssa kehää. Claude kuitenkin vaikuttaa "valmiimmalta" ja kehittyneemmältä sovelluskehitykseen.

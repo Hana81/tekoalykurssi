@@ -1,0 +1,16 @@
+[
+  {
+    "id": "db77f48c-144f-47e8-bf40-06ac8881f06d",
+    "name": "Hannu Turunen",
+    "phone": "+358443714203",
+    "address": "Sinkilätie 20 A 1",
+    "gender": "Nainen"
+  },
+  {
+    "id": "fcc84f3b-c799-4cf9-84d8-427ca0be75a7",
+    "name": "Hannu Turunen",
+    "phone": "+358443714203",
+    "address": "Sinkilätie 20 A 1",
+    "gender": "Mies"
+  }
+]

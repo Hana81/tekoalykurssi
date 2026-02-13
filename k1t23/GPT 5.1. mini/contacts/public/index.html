@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fi">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Yhteystiedot</title>
+    <style>
+        body {
+            font-family: system-ui, Arial;
+            max-width: 800px;
+            margin: 24px auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 12px
+        }
+
+        th,
+        td {
+            border: 1px solid #ddd;
+            padding: 8px
+        }
+
+        th {
+            background: #f2f2f2
+        }
+
+        form>* {
+            display: block;
+            margin: 6px 0
+        }
+
+        .row {
+            display: flex;
+            gap: 8px
+        }
+
+        .row input {
+            flex: 1
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Lisää yhteystieto</h1>
+
+    <form id="contact-form">
+        <div class="row">
+            <input id="name" name="name" placeholder="Nimi" required />
+            <input id="phone" name="phone" placeholder="Puhelinnumero" required />
+            <input id="address" name="address" placeholder="Osoite" required />
+        </div>
+        <button type="submit">Lisää</button>
+    </form>
+
+    <h2>Yhteystiedot</h2>
+    <div id="table-container"></div>
+
+    <script src="/app.js"></script>
+</body>
+
+</html>

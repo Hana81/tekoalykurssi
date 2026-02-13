@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fi">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Yhteystiedot</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <h1>Yhteystiedot</h1>
+        <p class="lead">Lisää ja hallitse yhteystietoja. Tiedot tallentuvat paikalliseen JSON-tiedostoon.</p>
+    </header>
+
+    <main class="container">
+        <section class="card form-card">
+            <form id="contactForm" class="form-grid">
+                <input id="name" placeholder="Nimi" required class="input" />
+                <input id="phone" placeholder="Puhelin" required class="input" />
+                                <input id="address" placeholder="Osoite" required class="input" />
+                                <select id="gender" required class="input">
+                                    <option value="" disabled selected>Sukupuoli</option>
+                                    <option value="Mies">Mies</option>
+                                    <option value="Nainen">Nainen</option>
+                                    <option value="Muu">Muu</option>
+                                </select>
+                                <button type="submit" class="btn primary">Lisää</button>
+            </form>
+        </section>
+
+        <section class="card">
+            <div class="section-header">
+                <h2>Yhteystiedot</h2>
+                <span id="count" class="muted">0</span>
+            </div>
+            <div class="table-wrap">
+                <table id="contactsTable" class="nice-table">
+                    <thead>
+                        <tr>
+                            <th>Nimi</th>
+                            <th>Sukupuoli</th>
+                            <th>Puhelin</th>
+                            <th>Osoite</th>
+                            <th>Toiminnot</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <div id="toast" class="toast" aria-live="polite"></div>
+
+    <script src="/app.js"></script>
+</body>
+
+</html>
